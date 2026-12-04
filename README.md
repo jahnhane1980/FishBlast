@@ -29,6 +29,7 @@ res://
 │   ├── hud.tscn
 │   └── hud.gd
 └── main.tscn               # Hauptszene (führt Aquarium, Spawner und UI zusammen)
+```
 
 ## Installation & Entwicklungsumgebung (PC / Laptop)
 
