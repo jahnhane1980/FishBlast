@@ -1,0 +1,20 @@
+# Godot 4+ spezifische Dateien
+.godot/
+*.translation
+
+# Exportierte Builds (APKs, AABs, Executables)
+builds/
+*.apk
+*.aab
+*.exe
+*.zip
+
+# Android Signatur-Schlüssel (falls du später eigene Keystores erstellst)
+*.keystore
+*.jks
+
+# OS- und Editor-Dateien
+.DS_Store
+Thumbs.db
+*.swp
+*~
