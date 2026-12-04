@@ -13,6 +13,7 @@ var initial_scale: Vector2
 @onready var collision_shape: CollisionShape2D = $CollisionShape2D
 
 func _ready() -> void:
+	add_to_group("entities")
 	input_pickable = true
 	input_event.connect(_on_input_event)
 	
@@ -78,4 +79,3 @@ func _on_input_event(_viewport: Node, event: InputEvent, _shape_idx: int) -> voi
 	if is_tap:
 		Signals.entity_tapped.emit(config.points, config.is_penalty)
 		queue_free()
-    
