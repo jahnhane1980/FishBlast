@@ -1,0 +1,8 @@
+[gd_scene format=3 uid="uid://bi8n7ejedrxe6"]
+
+[ext_resource type="Script" uid="uid://djxhrum72duy2" path="res://spawner/spawner.gd" id="1_khvsl"]
+
+[node name="Spawner" type="Node2D" unique_id=1657050186]
+script = ExtResource("1_khvsl")
+
+[node name="SpawnTimer" type="Timer" parent="." unique_id=1956334205]

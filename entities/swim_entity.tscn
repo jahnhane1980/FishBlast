@@ -1,0 +1,10 @@
+[gd_scene format=3 uid="uid://btp0m7f22dncr"]
+
+[ext_resource type="Script" uid="uid://bi082dbue3jrr" path="res://entities/swim_entity.gd" id="1_yt0py"]
+
+[node name="SwimEntity" type="Area2D" unique_id=1650363939]
+script = ExtResource("1_yt0py")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=994308787]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1624923673]
